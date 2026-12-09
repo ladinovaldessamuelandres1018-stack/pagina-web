@@ -1,0 +1,373 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zona Fútbol</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #07110d;
+            color: white;
+        }
+
+        header {
+            background: #101e17;
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h2 {
+            color: #b7f34a;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 12px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #b7f34a;
+        }
+
+        .inicio {
+            min-height: 450px;
+            padding: 100px 8%;
+            display: flex;
+            align-items: center;
+            background:
+                linear-gradient(90deg, #07110d, #07110d99),
+                url("https://images.unsplash.com/photo-1508098682722-e99c43a406b2?w=1500")
+                center/cover;
+        }
+
+        .inicio h1 {
+            font-size: 55px;
+            margin-bottom: 20px;
+        }
+
+        .inicio span {
+            color: #b7f34a;
+        }
+
+        .inicio p {
+            font-size: 18px;
+            margin-bottom: 25px;
+            max-width: 550px;
+        }
+
+        .boton {
+            display: inline-block;
+            background: #b7f34a;
+            color: #07110d;
+            padding: 13px 25px;
+            text-decoration: none;
+            border-radius: 7px;
+            font-weight: bold;
+        }
+
+        section {
+            padding: 65px 8%;
+        }
+
+        h2.titulo {
+            font-size: 32px;
+            margin-bottom: 30px;
+            color: #b7f34a;
+        }
+
+        .contenedor {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 22px;
+        }
+
+        .tarjeta {
+            background: #101e17;
+            border-radius: 12px;
+            overflow: hidden;
+            border: 1px solid #26392d;
+        }
+
+        .tarjeta img {
+            width: 100%;
+            height: 190px;
+            object-fit: cover;
+        }
+
+        .tarjeta-contenido {
+            padding: 20px;
+        }
+
+        .tarjeta h3 {
+            margin-bottom: 12px;
+            color: #b7f34a;
+        }
+
+        .tarjeta p {
+            color: #c5d0c8;
+            line-height: 1.5;
+        }
+
+        .partidos {
+            background: #0b1711;
+        }
+
+        .partido {
+            background: #16271e;
+            padding: 20px;
+            margin: 15px 0;
+            border-radius: 10px;
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            gap: 10px;
+            font-weight: bold;
+        }
+
+        .vs {
+            color: #b7f34a;
+            font-size: 22px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: #101e17;
+        }
+
+        th, td {
+            padding: 17px;
+            text-align: center;
+            border-bottom: 1px solid #304438;
+        }
+
+        th {
+            color: #b7f34a;
+        }
+
+        .nosotros {
+            text-align: center;
+        }
+
+        .nosotros p {
+            max-width: 700px;
+            margin: auto;
+            line-height: 1.8;
+            color: #c5d0c8;
+        }
+
+        footer {
+            background: #101e17;
+            text-align: center;
+            padding: 25px;
+            color: #b7f34a;
+        }
+
+        @media (max-width: 700px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav {
+                display: flex;
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 12px;
+            }
+
+            nav a {
+                margin: 0;
+            }
+
+            .contenedor {
+                grid-template-columns: 1fr;
+            }
+
+            .inicio h1 {
+                font-size: 38px;
+            }
+
+            .partido {
+                font-size: 13px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h2>⚽ ZONA FÚTBOL</h2>
+
+        <nav>
+            <a href="#inicio">Inicio</a>
+            <a href="#noticias">Noticias</a>
+            <a href="#partidos">Partidos</a>
+            <a href="#tabla">Tabla</a>
+            <a href="#nosotros">Nosotros</a>
+        </nav>
+    </header>
+
+    <section class="inicio" id="inicio">
+        <div>
+            <h1>EL FÚTBOL SE VIVE <span>CON TODO</span></h1>
+
+            <p>
+                Bienvenido a Zona Fútbol, el lugar donde
+                encontrarás información, pasión, equipos
+                y toda la emoción del deporte más popular del mundo.
+            </p>
+
+            <a href="#partidos" class="boton">
+                Ver partidos
+            </a>
+        </div>
+    </section>
+
+    <section id="noticias">
+        <h2 class="titulo">📰 Noticias del fútbol</h2>
+
+        <div class="contenedor">
+
+            <div class="tarjeta">
+                <img src="https://images.unsplash.com/photo-1522778119026-d647f0596c20?w=700">
+
+                <div class="tarjeta-contenido">
+                    <h3>Trabajo en equipo</h3>
+                    <p>
+                        El fútbol necesita comunicación,
+                        compañerismo y estrategia para
+                        conseguir grandes resultados.
+                    </p>
+                </div>
+            </div>
+
+            <div class="tarjeta">
+                <img src="https://images.unsplash.com/photo-1517466787929-bc90951d0974?w=700">
+
+                <div class="tarjeta-contenido">
+                    <h3>Entrenamiento</h3>
+                    <p>
+                        La disciplina y el esfuerzo diario
+                        permiten que los jugadores mejoren
+                        sus habilidades.
+                    </p>
+                </div>
+            </div>
+
+            <div class="tarjeta">
+                <img src="https://images.unsplash.com/photo-1521412644187-c49fa049e84d?w=700">
+
+                <div class="tarjeta-contenido">
+                    <h3>Pasión por el fútbol</h3>
+                    <p>
+                        Millones de personas disfrutan
+                        este deporte que une países,
+                        culturas y generaciones.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="partidos" id="partidos">
+        <h2 class="titulo">🏆 Próximos partidos</h2>
+
+        <div class="partido">
+            <span>🔵 Azules FC</span>
+            <span class="vs">VS</span>
+            <span>🔴 Rojos FC</span>
+        </div>
+
+        <div class="partido">
+            <span>🟢 Verdes FC</span>
+            <span class="vs">VS</span>
+            <span>🟡 Dorados FC</span>
+        </div>
+
+        <div class="partido">
+            <span>⚫ Negros FC</span>
+            <span class="vs">VS</span>
+            <span>⚪ Blancos FC</span>
+        </div>
+    </section>
+
+    <section id="tabla">
+        <h2 class="titulo">📊 Tabla de posiciones</h2>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Posición</th>
+                    <th>Equipo</th>
+                    <th>Partidos</th>
+                    <th>Puntos</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td>1</td>
+                    <td>Azules FC</td>
+                    <td>5</td>
+                    <td>12</td>
+                </tr>
+
+                <tr>
+                    <td>2</td>
+                    <td>Rojos FC</td>
+                    <td>5</td>
+                    <td>10</td>
+                </tr>
+
+                <tr>
+                    <td>3</td>
+                    <td>Verdes FC</td>
+                    <td>5</td>
+                    <td>9</td>
+                </tr>
+
+                <tr>
+                    <td>4</td>
+                    <td>Dorados FC</td>
+                    <td>5</td>
+                    <td>7</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section class="nosotros" id="nosotros">
+        <h2 class="titulo">Sobre nosotros</h2>
+
+        <p>
+            Zona Fútbol es una página creada para
+            los amantes del fútbol. Nuestro objetivo
+            es compartir la pasión por este deporte,
+            destacar el trabajo en equipo y disfrutar
+            cada momento dentro y fuera de la cancha.
+        </p>
+    </section>
+
+    <footer>
+        <p>⚽ ZONA FÚTBOL - 2026</p>
+        <p>La pasión nunca se detiene.</p>
+    </footer>
+
+</body>
+</html>
